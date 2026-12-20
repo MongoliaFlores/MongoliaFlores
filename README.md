@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello there, I'm MongoliaFlores 🛠️
 
-<!--
-**MongoliaFlores/MongoliaFlores** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer. Powered by coffee and curiosity.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a mobile developer. Learning, building, repeating. Based in Antwerp, Belgium.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+TypeScript & Next.js, Ruby, Julia, Python, Go & Rust, Kotlin & Android, Kotlin.
+
+**What are you working on right now?**
+Learning Scala and Haskell; Building a local-first app; Exploring CSS.
+
+_Thanks for reading — feel free to look around._
